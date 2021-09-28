@@ -2,7 +2,7 @@
 
 * [Ideas & Concept](https://github.com/MarkvHeusden/AI/wiki/Ideas-&-Concept)
 * [Interface](https://github.com/MarkvHeusden/AI/wiki/Interface)
-* [Design & Styling]()
+* [Design & Styling](https://github.com/MarkvHeusden/AI/wiki/Design-&-Styling)
 
 ## Design Rationale
 ## Product Biografie
