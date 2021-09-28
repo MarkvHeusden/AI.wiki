@@ -10,4 +10,4 @@
 
 * [Mark van Heusden](https://github.com/MarkvHeusden/AI/wiki/Mark-van-Heusden)
 * [Esther Willems](https://github.com/MarkvHeusden/AI/wiki/Esther-Willems)
-* [Shakira Hadjih]()
+* [Shakira Hadjih](Shakira Hadjih)
