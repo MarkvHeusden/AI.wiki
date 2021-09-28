@@ -1,6 +1,6 @@
 ## Concept
 
-* [Ideas & Concept]()
+* [Ideas & Concept](https://github.com/MarkvHeusden/AI/wiki/Ideas-&-Concept)
 * [Interface]()
 * [Design & Styling]()
 
