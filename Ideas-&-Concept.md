@@ -8,12 +8,15 @@ Telefoon unlocken met voice
 
 ## Concept
 
-Project HAN, Posture Bot Health Alert Network als je niet goed zit als je te lang achter beeldschem zit (om de 30 min pauze)
+Project HAN, Posture Bot Health Alert Network voor mensen met rugklachten (scolioses) en daardoor dus vaak schuin zitten. Posture Bot geeft je een melding wanneer de bot ziet dat je niet met rechte schouders achter je laptop zit.
 
-Wat doen we? Een bot die jou helpt met je positie achter de laptop. zo kun je werken zonder rug/ nek klachten. Hoe doen we dit? Door middel van teachable machine, die wij data voeren om de camera te laten herkennen wanneer de persoon niet goed zit Waarom doen we dat zo? omdat je op deze manier de algoritmes nauwkeurig kan trainen op de houding van de mens. zo weet de computer precies wanneer jij een seintje nodig hebt om je houding te verbeteren.
+**Wat doen we?** 
+Een bot die jou helpt met je positie achter de laptop. Zo kun je werken zonder rug/ nek klachten. 
+**Hoe doen we dit? **
+Door middel van teachable machine, die wij data voeren om de camera te laten herkennen wanneer de persoon niet goed zit 
+**Waarom doen we dat zo? **
+Omdat je op deze manier de algoritmes nauwkeurig kan trainen op de houding van de mens. Zo weet de computer precies wanneer jij een seintje nodig hebt om je houding te verbeteren.
 
-Hoe te werk: model trainen model exporteren website bouwen biografie 1A +- rationale 
-GitHub Eventueel: prototype van de site 
-eigen reflectie ding
-
-Bronnen Teachable Machine
+Hoe we te werk gaan: model trainen -> model exporteren -> website bouwen -> biografie 1A +- rationale 
+GitHub: prototype van de site 
+Individuele reflectie
