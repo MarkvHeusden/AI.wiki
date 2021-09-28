@@ -1,11 +1,13 @@
-## Concept
+
+## Design Rationale
+
+## Product Biografie
 
 * [Ideas & Concept](https://github.com/MarkvHeusden/AI/wiki/Ideas-&-Concept)
 * [Interface](https://github.com/MarkvHeusden/AI/wiki/Interface)
 * [Design & Styling](https://github.com/MarkvHeusden/AI/wiki/Design-&-Styling)
+* [Bronnen]()
 
-## Design Rationale
-## Product Biografie
 ## Individual reflections
 
 * [Mark van Heusden](https://github.com/MarkvHeusden/AI/wiki/Mark-van-Heusden)
