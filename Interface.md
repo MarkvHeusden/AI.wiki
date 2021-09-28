@@ -2,3 +2,4 @@ De bedoeling van Posture Bot is dat het programma op de achtergrond runnen en al
 
 De gebruiker moet tinprincipe dus alleen de bot aanzetten, toestemming geven en weer uitzetten.
 
+![](https://github.com/MarkvHeusden/AI)
