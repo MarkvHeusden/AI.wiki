@@ -7,6 +7,7 @@
 * [Interface](https://github.com/MarkvHeusden/AI/wiki/Interface)
 * [Design & Styling](https://github.com/MarkvHeusden/AI/wiki/Design-&-Styling)
 * [Bronnen](https://github.com/MarkvHeusden/AI/wiki/Bronnen)
+* [Empathie](https://github.com/MarkvHeusden/AI/wiki/Empathie)
 
 ## Individual reflections
 
