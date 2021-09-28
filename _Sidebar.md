@@ -8,6 +8,6 @@
 ## Product Biografie
 ## Individual reflections
 
-* [Mark van Heusden]()
+* [Mark van Heusden](https://github.com/MarkvHeusden/AI/wiki/Mark-van-Heusden)
 * [Esther Willems]()
 * [Shakira Hadjih]()
