@@ -1,7 +1,7 @@
 ## Concept
 
 * [Ideas & Concept](https://github.com/MarkvHeusden/AI/wiki/Ideas-&-Concept)
-* [Interface]()
+* [Interface](https://github.com/MarkvHeusden/AI/wiki/Interface)
 * [Design & Styling]()
 
 ## Design Rationale
