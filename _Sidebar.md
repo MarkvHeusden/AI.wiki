@@ -6,7 +6,7 @@
 * [Ideas & Concept](https://github.com/MarkvHeusden/AI/wiki/Ideas-&-Concept)
 * [Interface](https://github.com/MarkvHeusden/AI/wiki/Interface)
 * [Design & Styling](https://github.com/MarkvHeusden/AI/wiki/Design-&-Styling)
-* [Bronnen]()
+* [Bronnen](https://github.com/MarkvHeusden/AI/wiki/Bronnen)
 
 ## Individual reflections
 
