@@ -9,5 +9,5 @@
 ## Individual reflections
 
 * [Mark van Heusden](https://github.com/MarkvHeusden/AI/wiki/Mark-van-Heusden)
-* [Esther Willems]()
+* [Esther Willems](https://github.com/MarkvHeusden/AI/wiki/Esther-Willems)
 * [Shakira Hadjih]()
