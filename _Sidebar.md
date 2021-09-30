@@ -14,7 +14,7 @@
 * [Shakira Hadjih](https://github.com/MarkvHeusden/AI/wiki/Shakira-Hadjih)
 
 ## Product Biografie
-* [dIdeas & Concept](https://github.com/MarkvHeusden/AI/wiki/Ideas-&-Concept)
+* [Ideas & Concept](https://github.com/MarkvHeusden/AI/wiki/Ideas-&-Concept)
 * [design & Styling](https://github.com/MarkvHeusden/AI/wiki/Design-&-Styling)
 * [Empathie](https://github.com/MarkvHeusden/AI/wiki/Empathie)
 * [Interface](https://github.com/MarkvHeusden/AI/wiki/Interface)
