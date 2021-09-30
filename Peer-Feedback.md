@@ -5,6 +5,7 @@ In de les hebben we de mogelijkheid gekregen om ons prototype te testen bij ande
 ## Feedback eerste groepje
 
 * Laat in het begin de wenselijke positie zien, oftewel voeg een soort zero-state toe die gebruikers uitlegt hoe ze het moeten gebruiken en wat nou de juiste houding is.
+_Dit is in het uiteindelijke product_
 * Je krijgt al een rood lampje als je eventjes verkeerd zit.
 * Werkt het ook als je kleding hebt die camoufleert met de achtergrond? Herkent hij dan nog schouders?
 * De app moet leren wat de gebruiker zijn normale stand is.
