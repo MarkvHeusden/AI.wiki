@@ -1,4 +1,4 @@
-![Logo banner](styles/images/PB_logo_banner.png)
+![Logo banner](https://github.com/MarkvHeusden/AI/blob/main/styles/images/PB_logo_banner.png)
 
 Welcome to the AI wiki!
 
