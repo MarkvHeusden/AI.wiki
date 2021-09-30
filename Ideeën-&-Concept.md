@@ -1,13 +1,13 @@
 ## Ideeën
-Wij zijn begonnen met het brainstormen van een aantal
-
-
-houding: houding herkenning voor in publieke ruimtes, (bedreigend, gevaarlijk vs normale houdingen) afbeeldingen: herkenning wanneer iemand :( is of :) en eventuele hulp ingeschakeld moet worden onveilige situatie inschakelen; wanneer er hard geluid (geschreeuw) wordt aangegeven worden er hulp meldingen ingeschakeld. Herkennen met Teachable Machine wanneer een plant slap begint te hangen en water nodig heeft slappe plant goeie plant verschil ziet dan melding doorstuurt ergens naar die arduino die dus water toevoegt Krijgt melding wanneer er iemand in de kamer beweegt Telefoon unlocken met voice
+Wij zijn begonnen met het brainstormen van een aantal ideeën voor mogelijke concepten.
+1. Noting danger: een bot die houdingen herkenning doet voor in publieke ruimtes, (bedreigend, gevaarlijk vs normale houdingen).
+2. HappySadSystem: Herkenning wanneer iemand :( of :) is, en eventuele hulp inschakelen als dit nodig is.
+3. Soundsystem: Geluidsherkenning wanneer er een onveilige situatie gaande is; wanneer er bijvoorbeeld een hard geluid (geschreeuw) wordt aangegeven worden er hulp meldingen ingeschakeld.
+4. Plantifyer: Herken met Teachable Machine wanneer een plant slap begint te hangen en water nodig heeft. deze melding wordt doorgestuurd nar arduino hardware die de plant automatisch water geeft. 
+5. Boeventrap: Een melding wanneer er iemand in de kamer beweegt wanneer je bijvoorbeeld op vakantie bent.
 
 ## Concept
-Project HAN, Posture Bot Health Alert Network voor mensen met rugklachten (scolioses) en daardoor dus vaak schuin zitten. Posture Bot geeft je een melding wanneer de bot ziet dat je niet met rechte schouders achter je laptop zit.
+Ons concept heet project HAN. De Posture Bot Health Alert Network. De Posture Bot is speciaal ontworpen voor mensen met rugklachten (scolioses) en die daardoor vaak schuin uitgezakt achter hun laptop zitten. De Posture Bot geeft je een melding wanneer de bot ziet dat je niet met rechte schouders achter je laptop zit, waardoor de gebruiker bewust wordt van zijn/haar houding en hier wat aan kan doen om verdere klachten te voorkomen!
 
-Wat doen we? Een bot die jou helpt met je positie achter de laptop. Zo kun je werken zonder rug/ nek klachten. Hoe doen we dit? Door middel van teachable machine, die wij data voeren om de camera te laten herkennen wanneer de persoon niet goed zit Waarom doen we dat zo? Omdat je op deze manier de algoritmes nauwkeurig kan trainen op de houding van de mens. Zo weet de computer precies wanneer jij een seintje nodig hebt om je houding te verbeteren.
-
-Hoe we te werk gaan: model trainen -> model exporteren -> website bouwen -> biografie 1A +- rationale GitHub: prototype van de site Individuele reflectie
+Wat doen we? Een bot bouwen die jou helpt met je positie achter de laptop. Zo kun je werken zonder rug/nek klachten. Hoe doen we dit? Door middel van de teachable machine, die wij data voeren om de camera te laten herkennen wanneer de persoon niet goed zit. Waarom doen we dat zo? Omdat je op deze manier de algoritmes nauwkeurig kan trainen op de houding van de mens. Zo weet de computer precies wanneer jij een seintje nodig hebt om je houding te verbeteren.
 
