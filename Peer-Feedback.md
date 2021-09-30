@@ -17,4 +17,4 @@ In de les hebben we de mogelijkheid gekregen om ons prototype te testen bij ande
 ## Aanpassing na feedback
 
 Na deze feedback hebben we wat dingen in ons concept gewijzigd.
-* Een zero-state toevoegen is iets belangrijks waar we nog niet over gedacht hadden. In een werkend product zou de gebruiker dus eerst te zien krijgen wat de bedoeling is. Ook wanneer hij niet goed in beeld is zou hij dit moeten krijgen.
+* Een zero-state toevoegen is iets belangrijks waar we nog niet over gedacht hadden. In een werkend product zou de gebruiker dus eerst te zien krijgen wat de bedoeling is. Ook wanneer hij niet goed in beeld is zou hij dit moeten krijgen. Daarom hebben we hiervoor een zero-state ontworpen die je kan vinden in de schetsen van het toekomstige product.
