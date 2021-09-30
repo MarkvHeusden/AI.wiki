@@ -1,5 +1,4 @@
 
-## Design Rationale
 
 ## Product Biografie
 
