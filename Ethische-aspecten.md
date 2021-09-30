@@ -18,3 +18,5 @@ Automation and Employment kan van invloed zijn op onze applicatie. Onze PostureB
 # Hoe ethisch is PostureBot
 Wij denken dat PostureBot dus een ethische oplossing is op het probleem van rugklachten en slechte houding. Het lost namelijk een probleem op met de huidige gezondheid van mensen. Wij willen ons product zo transparant mogelijk houden en toegankelijk maken voor iedereen. Wel zal je altijd gebruikers hebben die de applicatie minder goed kunnen gebruiken, bijvoorbeeld doordat zij aandoeningen hebben aan hoofd of schouders, waardoor de AI deze gebruikers minder goed herkend. Dit zal alleen verholpen kunnen worden door middel van machine learning binnen de applicatie. Door meer data te hebben van gebruikers (die aangeven dat zij deze data willen delen) kan de AI uiteindelijk beter werken op mensen die misschien niet hetzelfde eruit zien als anderen.
 
+# Bron
+Müller, C. (2020, 30 april). Ethics of Artificial Intelligence and Robotics (Stanford Encyclopedia of Philosophy). Stanford Encyclopedia of Philosophy. (https://plato.stanford.edu/entries/ethics-ai/)
