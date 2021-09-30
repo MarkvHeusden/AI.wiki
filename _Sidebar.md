@@ -14,8 +14,4 @@
 * [Esther Willems](https://github.com/MarkvHeusden/AI/wiki/Esther-Willems)
 * [Shakira Hadjih](https://github.com/MarkvHeusden/AI/wiki/Shakira-Hadjih)
 
-## Product Biografie
-* [Ideas & Concept](https://github.com/MarkvHeusden/AI/wiki/Ideas-&-Concept)
-* [design & Styling](https://github.com/MarkvHeusden/AI/wiki/Design-&-Styling)
-* [Empathie](https://github.com/MarkvHeusden/AI/wiki/Empathie)
-* [Interface](https://github.com/MarkvHeusden/AI/wiki/Interface)
+
