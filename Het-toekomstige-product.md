@@ -5,11 +5,16 @@ Het prototype wat wij hebben gebouwd voor dit project geeft een klein tipje van 
 Het ideale product werkt als systeem op de achtergrond en ondersteund de gebruiker met notificatie's en/of meldingen over de houding. Met de kennis van nu en gebouwd door eventuele deskundigen kan ons concept in deze tijd al uitgewerkt worden tot werkende applicatie.
 
 ### 1. De gebruiker begint vanaf een zero-state, en weet dus niet wat hij/zij kan verwachten en moet doen. Het systeem geeft aan dat het belangrijk is eerst recht te zitten voor de laptop:
+
 ![?](https://github.com/MarkvHeusden/AI/blob/main/styles/images/1_Tekengebied%201.png)
 
 ### 2. Het systeem herkent dmv AI of de gebruiker recht zit en geeft dit aan
 
+![img 2](https://github.com/MarkvHeusden/AI/blob/main/styles/images/2_Tekengebied%201.png)
+
 ### 3. Mocht het bovenste niet het geval zijn, krijgt de gebruiker dit ook te horen
+
+
 
 ### 4. Tijdens het werken krijgt de gebruiker meldingen over hoe zijn/haar houding verbeterd kan worden
 
