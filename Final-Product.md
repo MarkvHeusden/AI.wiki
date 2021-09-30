@@ -1,4 +1,4 @@
-# Final Product
+## Final Product
 
 Ons uiteindelijke product van PostureBot is een prototype geworden die werkt door middel van Teachable Machine. Je kunt deze zelf [hier uit proberen.](https://markvheusden.github.io/AI/) Om PostureBot goed te laten werken is het van belang dat de schouders van de persoon goed in beeld zijn.
 
