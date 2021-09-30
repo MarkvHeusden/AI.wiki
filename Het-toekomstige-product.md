@@ -9,9 +9,9 @@ Het ideale product werkt als systeem op de achtergrond en ondersteund de gebruik
 ## Machine Learning 
 Ons product maakt gebruik van machine learning, het model wordt getraind door algoritmes om de houdingen te herkennen en de goede meldingen af te geven. Nadat het model getraind is, kan het nog voorvallen dat de AI niet goed werkt. Neem bijvoorbeeld het niet goed herkennen waardoor de AI niet zijn werk kan doen, tegenlicht wat zorgt voor te veel contrast of iemand die net wat te hoog of te laag zit. De applicatie leert tijdens het draaien van de fouten die gemaakt worden en probeert zich aan te passen op zijn/haar gebruiker, om optimaal de taak uit te kunnen voeren.
 
+AI/styles/images/1_Tekengebied 1.png
 
 
-![?](https://github.com/MarkvHeusden/AI/styles/images/1_Tekengebied 1.png)
 
 
 
