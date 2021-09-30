@@ -9,7 +9,8 @@ Wij zijn begonnen met het brainstormen van een aantal ideeën voor mogelijke con
 ## Concept
 Ons concept heet project HAN. De Posture Bot Health Alert Network. De Posture Bot is speciaal ontworpen voor mensen met rugklachten (scolioses) en die daardoor vaak schuin uitgezakt achter hun laptop zitten. De Posture Bot geeft je een melding wanneer de bot ziet dat je niet met rechte schouders achter je laptop zit, waardoor de gebruiker bewust wordt van zijn/haar houding en hier wat aan kan doen om verdere klachten te voorkomen!
 
-Wat doen we? Een bot bouwen die jou helpt met je positie achter de laptop. Zo kun je werken zonder rug/nek klachten. Hoe doen we dit? Door middel van de teachable machine, die wij data voeren om de camera te laten herkennen wanneer de persoon niet goed zit. Waarom doen we dat zo? Omdat je op deze manier de algoritmes nauwkeurig kan trainen op de houding van de mens. Zo weet de computer precies wanneer jij een seintje nodig hebt om je houding te verbeteren.
+## Hoe gaan wij te werk?
+Om een bot te bouwen die jou helpt met je positie achter de laptop, moeten wij eerst een ML model trainen deze verkeerde houdingen te herkennen. Hoe doen we dit? Door middel van de teachable machine, die wij data voeren om de camera te laten herkennen wanneer de persoon niet goed zit. Op deze manier kunnen we de algoritmes nauwkeurig trainen op de houding van de mens. Zo weet de computer precies wanneer jij een seintje nodig hebt om je houding te verbeteren.
 
 ![Posture Bot](https://github.com/MarkvHeusden/AI/blob/main/styles/images/PB_logo_banner.png)
 
