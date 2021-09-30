@@ -14,7 +14,7 @@ Het ideale product werkt als systeem op de achtergrond en ondersteund de gebruik
 
 ### 3. Mocht het bovenste niet het geval zijn, krijgt de gebruiker dit ook te horen
 
-
+![img3](https://github.com/MarkvHeusden/AI/blob/main/styles/images/3_Tekengebied%201.png)
 
 ### 4. Tijdens het werken krijgt de gebruiker meldingen over hoe zijn/haar houding verbeterd kan worden
 
