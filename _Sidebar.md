@@ -1,7 +1,6 @@
 ## Product Rationale
 
 * [Ideeën & Concept](https://github.com/MarkvHeusden/AI/wiki/Ideeën-&-Concept)
-* [Opbouw van het project](https://github.com/MarkvHeusden/AI/wiki/Opbouw-van-het-project)
 * [Het toekomstige product](https://github.com/MarkvHeusden/AI/wiki/Het-toekomstige-product)
 * [Ethische aspecten](https://github.com/MarkvHeusden/AI/wiki/Ethische-aspecten)
 * [Peer Feedback](https://github.com/MarkvHeusden/AI/wiki/Peer-Feedback)
