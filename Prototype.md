@@ -10,7 +10,7 @@ Om ons prototype in Teachable Machine werkend te maken hebben we alle 3 een proj
 
 
 ### Stap 2: Testen
-Vervolgens zijn we alle 3 onze prototypes gaan testen op elkaar. De ene persoon had veel meer foto's laten maken door Teachable Machine dan de ander, waardoor ze niet allemaal even goed werkte ook. Uiteindelijk bleek het prototype van Esther het beste te werken. Hier aan hebben we handmatig (met javascript) extra data toegevoegd, omdat het nog niet perfect werkte als iemand naar de zijkant keek. Hierna werkte het een stuk beter en konden we verder.
+Vervolgens zijn we alle 3 onze prototypes gaan testen op elkaar. De ene persoon had veel meer foto's laten maken door Teachable Machine dan de ander, waardoor ze niet allemaal even goed werkte ook. Uiteindelijk bleek het prototype van Esther het beste te werken. Hier aan hebben we handmatig (in teachable machine) extra data toegevoegd, omdat het nog niet perfect werkte als iemand naar de zijkant keek. Hierna werkte het een stuk beter en konden we verder.
 
 ### Stap 3: PostureBot V1
 Nadat onze houding goed herkend werd hebben we dit prototype geëxporteerd naar ons PostureBot project. Vervolgens hebben wat simpele aanpassingen CSS toegevoegd en getest of alles nog werkte naar behoren.
