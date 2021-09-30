@@ -10,4 +10,5 @@ We hebben unaniem gekozen voor de Tech uitwerking, omdat dit onze interesse mete
 - Het model getraind
 - De code gereproduceerd
 - Het prototype ondervonden aan User testing
+
 Ik ben zelf verantwoordelijk geweest voor een deel van de Rationale, zoals de visie van het toekomstige product met visuele uitwerkingen en het communiceren van het concept en de ideeën.
