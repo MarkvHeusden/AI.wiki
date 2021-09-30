@@ -1,6 +1,6 @@
 
 
-## Product Biografie
+## Product Biografie (rationale?)
 
 * [Ideeën & Concept](https://github.com/MarkvHeusden/AI/wiki/Ideeën-&-Concept)
 * [Opbouw van het project](https://github.com/MarkvHeusden/AI/wiki/Opbouw-van-het-project)
